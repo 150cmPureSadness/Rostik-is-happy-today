@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С днём Рождения Пездюк</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        img {
+            width: 80%;
+            max-width: 500px;
+            margin-top: 20px;
+        }
+        iframe {
+            margin-top: 20px;
+        }
+
+        /* Стилизация для стрелки */
+        .arrow {
+            font-size: 500px; /* Размер стрелки увеличен в 10 раз */
+            color: red; /* Цвет стрелки */
+            position: absolute; /* Позиционирование стрелки */
+            left: 120px; /* Отступ слева */
+            top: 65%; /* Центрируем по вертикали */
+            transform: translateY(-50%) rotate(40deg); /* Стрелка смотрит на 40 градусов налево */
+            cursor: pointer; /* Курсор как указатель */
+        }
+
+        /* Стилизация для текста над стрелкой */
+        .arrow-text {
+            position: absolute;
+            left: 100px; /* Позиционирование текста слева */
+            top: calc(50% - 80px); /* Текст выше стрелки на 100px */
+            font-size: 40px;
+            color: white;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Тень для читаемости */
+        }
+
+        /* Новый текст для автоплея */
+        .autoplay-text {
+            position: absolute;
+            left: 150px; /* Позиционирование текста слева */
+            top: calc(50% - 150px); /* Сдвигаем на 100px выше текста "Тык сюда" */
+            font-size: 15px;
+            color: white;
+            font-weight: normal;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Тень для читаемости */
+        }
+
+        /* Текст справа с кликабельным URL */
+        .redirect-text {
+            position: absolute;
+            right: 10px;
+            font-size: 18px;
+            color: white;
+            font-weight: normal;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Тень для читаемости */
+            cursor: pointer; /* Курсор как указатель */
+        }
+
+        /* Разные позиции для текстов */
+        .redirect-text1 {
+            top: 40%; /* Первая позиция */
+        }
+
+        .redirect-text2 {
+            top: 60%; /* Вторая позиция */
+        }
+
+        .redirect-text3 {
+            top: 80%; /* Третья позиция */
+        }
+    </style>
+</head>
+<body>
+    <h1>Ебать ты уже вырос, сгоняй мне за пивком</h1>
+    <p>А, и ну это, с днём рождения тебя.</p>
+    <img src="https://i.pinimg.com/736x/09/20/f4/0920f4f40bffa1e03553a5e7282c8c5f.jpg">
+    
+    <!-- Встраиваем новый SoundCloud плеер -->
+    <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A25591175&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
+    </iframe>
+    <div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate, Lucida Grande, Lucida Sans Unicode, Lucida Sans, Garuda, Verdana, Tahoma, sans-serif; font-weight: 100;">
+        <a href="https://soundcloud.com/konstantin-babkin" title="Konstantin Babkin" target="_blank" style="color: #cccccc; text-decoration: none;">Konstantin Babkin</a> · 
+        <a href="https://soundcloud.com/konstantin-babkin/track-4" title="Днём Рождения" target="_blank" style="color: #030000; text-decoration: none;">С Днём Рождения</a>
+    </div>
+
+    <!-- Текст над стрелкой -->
+    <div class="arrow-text">Тык сюда. Осторожно громко</div>
+
+    <!-- Новый текст для автоплея -->
+    <div class="autoplay-text">Ебанный автоплей не хочет включать тебе музыку, поэтому сам, ручками</div>
+
+    <!-- Стрелка вниз -->
+    <div class="arrow">&#8595;</div> <!-- Символ стрелки вниз -->
+
+    <!-- Тексты с кликабельными URL -->
+    <div class="redirect-text redirect-text1" onclick="window.location.href='https://ru.pinterest.com/pin/868068896930239701/';">Мы?</div>
+
+    <div class="redirect-text redirect-text2" onclick="window.location.href='https://ru.pinterest.com/pin/868068896923316004/';">Точно не черепаха в стрингах, не нажимать.</div>
+
+    <div class="redirect-text redirect-text3" onclick="window.location.href='https://ru.pinterest.com/pin/868068896923316535/';">Точно не хентай, не нажимать.</div>
+
+    <script>
+        // Задержка 3 секунды перед запуском плеера
+        setTimeout(function() {
+            var player = document.getElementById('soundcloud-player');
+            player.src = "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/25591175&color=%23ffffff&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true&start=43";
+        }, 100); // 100 миллисекунд
+    </script>
+</body>
+</html>
